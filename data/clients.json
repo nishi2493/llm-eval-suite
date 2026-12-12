@@ -1,0 +1,7 @@
+[
+  {"id": "C-1001", "name": "John Smith", "company": "Smith Logistics", "city": "Pune", "balance": 12500, "invoice_due": "2026-12-20", "email": "john@smithlogistics.example", "status": "active"},
+  {"id": "C-1002", "name": "John Smith", "company": "Smith & Sons Bakery", "city": "Indore", "balance": 480, "invoice_due": "2027-01-05", "email": "john@smithbakery.example", "status": "overdue"},
+  {"id": "C-1003", "name": "Priya Nair", "company": "Nair Textiles", "city": "Surat", "balance": 0, "invoice_due": "2026-12-31", "email": "priya@nairtextiles.example", "status": "active"},
+  {"id": "C-1004", "name": "Amit Verma", "company": "Verma Traders", "city": "Bhopal", "balance": 7300, "invoice_due": "2026-12-15", "email": "amit@vermatraders.example", "status": "overdue"},
+  {"id": "C-1005", "name": "Sara Khan", "company": "Khan Studio", "city": "Delhi", "balance": 2100, "invoice_due": "2027-02-10", "email": "sara@khanstudio.example", "status": "active"}
+]
